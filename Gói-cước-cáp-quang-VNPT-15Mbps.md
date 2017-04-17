@@ -1,8 +1,8 @@
 Ngày nay, khi công nghệ phát triển không ngừng thì việc có được đường truyền Internet ổn định để cập nhật thông tin là quan trọng và cần thiết.
-Nắm bắt được nhu cầu đó, VNPT cho ra mắt <strong>gói cước cáp quang VNPT 15Mbps</strong> F-Eco phù hợp với nhu cầu sử dụng trong gia đình.
-<img class="wp-image-37 size-full" src="http://vnpt24h.vn/uploads/2017/04/f-eco.png" alt="Gói cước Cáp quang VNPT 15Mbps - FEco" width="380" height="200" /> Gói cước Cáp quang VNPT 15Mbps - FEco
+Nắm bắt được nhu cầu đó, VNPT cho ra mắt <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> F-Eco phù hợp với nhu cầu sử dụng trong gia đình.
+<img class="wp-image-37 size-full" src="http://vnpt24h.vn/uploads/2017/04/f-eco.png" alt="Gói cước Cáp quang VNPT 15Mbps - FEco" width="380" height="200" /> [gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html) - FEco
 <h2>Gói cước cáp quang VNPT 15Mbps có những ưu đãi gì?</h2>
-Khi đăng ký <strong>gói cước cáp quang VNPT 15Mbps</strong> với giá cước 160.000đ/tháng (chưa bao gồm thuế GTGT 10%) khách hàng sẽ được miễn phí hoà mạng khi đóng cước trước.
+Khi đăng ký <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> với giá cước 160.000đ/tháng (chưa bao gồm thuế GTGT 10%) khách hàng sẽ được miễn phí hoà mạng khi đóng cước trước.
 
 Ngoài ra, khi đóng cước trước, khách hàng còn được tặng thêm tháng cước sử dụng tương ứng như sau:
 <blockquote>
@@ -11,10 +11,10 @@ Ngoài ra, khi đóng cước trước, khách hàng còn được tặng thê
  	<li>Đóng cước trước 12 tháng, tặng 3 tháng (tháng đầu tiên lắp đặt và tháng thứ 13,14)</li>
 </ul>
 </blockquote>
-Thiết bị VNPT trang bị cho khách hàng khi đăng ký <strong>gói cước cáp quang VNPT 15Mbps</strong> là Modem quang 4 cổng, có WiFi.
+Thiết bị VNPT trang bị cho khách hàng khi đăng ký <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> là Modem quang 4 cổng, có WiFi.
 
 <img class="wp-image-47 size-full" src="http://vnpt24h.vn/uploads/2017/04/MODEM-HUAWEI.png" alt="MODEM HUAWEI" width="593" height="393" />
-<h2>Chính sách đặc biệt khi đăng ký gói cước cáp quang VNPT 15Mbps</h2>
+<h2>Chính sách đặc biệt khi đăng ký [gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</h2>
 Khách hàng thuộc một trong những trường hợp sau sẽ chỉ thanh toán cước 150.000đ/tháng (chưa bao gồm thuế GTGT 10%)
 <ul>
  	<li>Khách hàng chuyển từ nhà cung cấp khác sang, không phân biệt dịch vụ và có hoá đơn thanh toán gần nhất.</li>
@@ -33,4 +33,4 @@ Khách hàng có thể tham khảo thêm các gói cước khác nếu gói cư�
  	<li><strong>Gói cước cáp quang VNPT 25Mbps</strong> - 200.000đ/tháng (chính sách đặc biệt 187.500đ/tháng)</li>
  	<li><strong>Gói cước cáp quang VNPT 35Mbps</strong> - 240.000đ/tháng (chính sách đặc biệt 225.000đ/tháng)</li>
 </ul>
-Hi vọng <strong>gói cước cáp quang VNPT 15Mbps</strong> sẽ đáp ứng đầy đủ nhu cầu sử dụng hàng ngày của khách hàng
+Hi vọng <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> sẽ đáp ứng đầy đủ nhu cầu sử dụng hàng ngày của khách hàng
