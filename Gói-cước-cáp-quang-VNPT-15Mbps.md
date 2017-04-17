@@ -1,7 +1,7 @@
 Ngày nay, khi công nghệ phát triển không ngừng thì việc có được đường truyền Internet ổn định để cập nhật thông tin là quan trọng và cần thiết.
 Nắm bắt được nhu cầu đó, VNPT cho ra mắt <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> F-Eco phù hợp với nhu cầu sử dụng trong gia đình.
-<img class="wp-image-37 size-full" src="http://vnpt24h.vn/uploads/2017/04/f-eco.png" alt="Gói cước Cáp quang VNPT 15Mbps - FEco" width="380" height="200" /> [gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html) - FEco
-<h2>Gói cước cáp quang VNPT 15Mbps có những ưu đãi gì?</h2>
+<img class="wp-image-37 size-full" src="http://vnpt24h.vn/uploads/2017/04/f-eco.png" alt="Gói cước Cáp quang VNPT 15Mbps - FEco" width="380" height="200" /> <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> - FEco
+<h2><strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> có những ưu đãi gì?</h2>
 Khi đăng ký <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> với giá cước 160.000đ/tháng (chưa bao gồm thuế GTGT 10%) khách hàng sẽ được miễn phí hoà mạng khi đóng cước trước.
 
 Ngoài ra, khi đóng cước trước, khách hàng còn được tặng thêm tháng cước sử dụng tương ứng như sau:
