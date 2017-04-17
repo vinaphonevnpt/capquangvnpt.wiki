@@ -14,7 +14,7 @@ Ngoài ra, khi đóng cước trước, khách hàng còn được tặng thê
 Thiết bị VNPT trang bị cho khách hàng khi đăng ký <strong>[gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</strong> là Modem quang 4 cổng, có WiFi.
 
 <img class="wp-image-47 size-full" src="http://vnpt24h.vn/uploads/2017/04/MODEM-HUAWEI.png" alt="MODEM HUAWEI" width="593" height="393" />
-<h2>Chính sách đặc biệt khi đăng ký [gói cước cáp quang VNPT 15Mbps](http://vnpt24h.vn/giadinh/goi-cuoc-cap-quang-vnpt-15mbps.html)</h2>
+<h2>Chính sách đặc biệt khi đăng ký gói cước cáp quang VNPT 15Mbps</h2>
 Khách hàng thuộc một trong những trường hợp sau sẽ chỉ thanh toán cước 150.000đ/tháng (chưa bao gồm thuế GTGT 10%)
 <ul>
  	<li>Khách hàng chuyển từ nhà cung cấp khác sang, không phân biệt dịch vụ và có hoá đơn thanh toán gần nhất.</li>
